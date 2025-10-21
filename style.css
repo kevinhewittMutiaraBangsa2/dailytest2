@@ -1,0 +1,15 @@
+body {
+    background-color: darkslateblue;
+}
+
+.TryLimbusCompany {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.Lirik {
+    color: greenyellow;
+    font-family: 'Gill Sans', sans-serif;
+    text-align: center;
+}
